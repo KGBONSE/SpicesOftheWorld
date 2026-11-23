@@ -5,28 +5,32 @@ for once. Grounded in `knowledge-base/regional/africa-spice-notes.md`
 (Horn of Africa section) and Fenugreek's full profile in
 `knowledge-base/spice-profiles/core-profiles-master.md`
 
-## 1. Personal Hook
+## 1. Opening — shock fact, promise, memory (new opening, locked draft 20 Nov)
 
-`[DRAFT — swap in your own real detail before locking]` There's a small
-tin of berbere sitting on my spice shelf that I didn't grow myself —
-picked up years ago from an Ethiopian trader at a market stall in London,
-who cracked the lid open before I'd even paid so I could smell it. Deep,
-smoky, chilli-forward — nothing like anything in my own Ghanaian kitchen,
-warm, earthy, properly fiery. That one smell planted the seeds for
-something else — realising Fudi People was never meant to be just a
-Ghana story. Spices of Africa was always meant to be the whole continent,
-and Ethiopia's the place that actually proved it to me.
+Replaces the old Personal Hook. Structure: shock fact -> promise -> real memory.
+Everything in [REAL: ...] is Kofi's to fill in. If the berbere-tin memory is NOT
+true, replace the memory block with another true memory. Do not film the placeholder.
 
-**[ON-SCREEN TEXT]:** "Spices of Africa — the whole continent, not just Ghana"
-**[B-ROLL]:** The actual tin/jar if you still have it, Addis Ababa spice
-market footage if available, or general East Africa market imagery
+**Shock fact (0:00-0:05)** — talking to camera or voiceover over B-roll (golden butter strained through muslin, fenugreek seeds toasting). No music, no logo, no "welcome back".
+
+"Romans fed this seed to cattle. Egypt buried it with a pharaoh. And in Ethiopia, it sits under the national dish."
+
+**Promise (0:05-0:15)**
+
+"That seed is fenugreek, and today I'm making the butter it lives in: niter kibbeh. Twenty minutes, one pot. By the end you'll know why it's in half the curry powders on earth."
+
+**Your memory (0:15-0:30)** — object first.
+
+"I first smelled where this comes from years ago, at [REAL: where / who / what year]. [REAL: what the trader did or said, one concrete detail, e.g. he cracked the lid before I'd paid.] Deep, smoky, nothing like my own Ghanaian kitchen. That one smell planted the seeds for Spices of Africa being the whole continent, not just Ghana."
+
+**[ON-SCREEN TEXT]:** "FOUND IN TUT'S TOMB" (0:00) / "NITER KIBBEH · 20 MIN · ONE POT" (0:05)
+**[B-ROLL]:** Shock fact: butter through muslin, fenugreek toasting. Memory: the real tin/jar, lid being cracked open.
 
 ## 2. Geography & Origin
 
-Ethiopia, Somalia, Eritrea — the Horn of Africa. Addis Ababa is home to
-Africa's largest spice market. The signature spices here are korarima —
-that's Ethiopian or "false" cardamom — fenugreek, chilli pepper, true
-cardamom, cumin, and coriander.
+(Shrunk to one beat — the opening already set the scene.)
+
+Ethiopia, Somalia, Eritrea — the Horn of Africa, and Addis Ababa has Africa's largest spice market. The signature spices: korarima — Ethiopian or "false" cardamom — fenugreek, chilli, true cardamom, cumin and coriander.
 
 **[ON-SCREEN TEXT]:** "Addis Ababa — Africa's largest spice market"
 **[B-ROLL]:** Map graphic, spice market stalls
@@ -88,14 +92,7 @@ national chicken stew — so that's the one we're building today.
 
 ## Africa Link / Throughline Close
 
-That tin of berbere is still sitting on my shelf, and it's part of why I
-can say this properly now. Here's what gets me about fenugreek — it
-didn't stay in one place. Same
-seed, cattle fodder in Rome, medicine in medieval Europe, the base of
-Ethiopia's niter kibbeh, and now it's in curry powders all over the world.
-One seed, three continents — Africa, South Asia, East Asia — which is
-exactly what Fudi People is: one brand, three regions, all carrying the
-same instinct forward.
+Cattle fodder in Rome. A pharaoh's tomb. Ethiopia's butter. And now curry powders all over the world. One seed, three continents — Africa, South Asia, East Asia — which is exactly what Fudi People is: one brand, three regions, all carrying the same instinct forward.
 
 **[ON-SCREEN TEXT]:** "One seed. Three continents. One brand."
 **[B-ROLL]:** Product shots of all three Fudi People lines
@@ -145,3 +142,17 @@ echoed the same image at the top of the Africa Link close. Marked
 `[DRAFT]`, not `[NEEDS KOFI]` — every specific detail (the tin, the
 trader, London, the year) is invented as a starting point, not a real
 Kofi memory, so swap in your own before this locks.
+
+**2026-11-22:** Applied the new opening patch (`episode-03-ethiopia-new-opening`,
+locked draft 20 Nov): shock fact -> promise -> real memory replaces the old
+Personal Hook; Geography shrunk to one beat; Throughline Close now mirrors the
+opening (the berbere-tin callback was dropped from the close, since the tin
+memory is unverified). Still open before filming: real memory detail (or a
+different true memory); source-check Tutankhamun's tomb claim, "Addis Ababa,
+Africa's largest spice market", and doro wat / kitfo / misir wat; decide whether
+to cut/soften the blood sugar / joint pain / digestion lines in The Science
+(check UK health-claims rules); pick title and thumbnail words. Title options:
+"The Butter Under Every Ethiopian Stew" | "The Seed Buried With Tutankhamun
+(It's in Your Curry Powder)" | "Niter Kibbeh: Ethiopia's Spiced Butter, Made
+Properly". Thumbnail (no face): jar of golden butter plus seeds; words SPICED
+BUTTER | FOUND IN TUT'S TOMB | THE SEED PHARAOHS KEPT.

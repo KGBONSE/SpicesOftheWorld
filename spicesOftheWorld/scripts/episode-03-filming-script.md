@@ -9,8 +9,8 @@ If the underlying script changes, this file needs a manual re-sync — it's a
 reading copy, not the source of truth (that's
 `episode-03-ethiopia-niter-kibbeh.md`).
 
-Open items before locking: swap your own real detail into the Personal Hook
-(the berbere-tin memory is an invented placeholder). The Niter Kibbeh blend
+Open items before locking: fill the [REAL: …] memory detail in the new opening
+(the berbere-tin memory is an unverified placeholder — use another true memory if needed). The Niter Kibbeh blend
 has exact measurements from the source — no test-cook needed for the blend
 itself. Source-check doro wat / kitfo / misir wat before filming (goes a
 little past the book).
@@ -22,27 +22,25 @@ little past the book).
 to back. An optional Addis Ababa spice-market cold open can be voiced over
 market footage separately — see the full script.*
 
-### 1 · Personal Hook
-*(Draft — swap in your own real detail before locking.)*
+### 1 · Opening (shock fact → promise → memory)
+*(New opening, locked draft 20 Nov. Fill in the [REAL: …] bits. If the berbere-tin memory isn't true, use another true memory — don't film the placeholder.)*
 
-There's a small tin of berbere sitting on my spice shelf that I didn't grow
-myself — picked up years ago from an Ethiopian trader at a market stall in
-London, who cracked the lid open before I'd even paid so I could smell it.
-Deep, smoky, chilli-forward — nothing like anything in my own Ghanaian
-kitchen, warm, earthy, properly fiery. That one smell planted the seeds for
-something else — realising Fudi People was never meant to be just a Ghana
-story. Spices of Africa was always meant to be the whole continent, and
-Ethiopia's the place that actually proved it to me.
+**Shock fact (0:00-0:05)** — talking to camera or voiceover over B-roll. No music, no logo, no "welcome back".
 
-*On-screen: "Spices of Africa — the whole continent, not just Ghana" ·
-B-roll: the actual tin/jar if you still have it, Addis Ababa spice market
-footage if available, or general East Africa market imagery*
+"Romans fed this seed to cattle. Egypt buried it with a pharaoh. And in Ethiopia, it sits under the national dish."
+
+**Promise (0:05-0:15)**
+
+"That seed is fenugreek, and today I'm making the butter it lives in: niter kibbeh. Twenty minutes, one pot. By the end you'll know why it's in half the curry powders on earth."
+
+**Your memory (0:15-0:30)** — object first.
+
+"I first smelled where this comes from years ago, at [REAL: where / who / what year]. [REAL: what the trader did or said, one concrete detail, e.g. he cracked the lid before I'd paid.] Deep, smoky, nothing like my own Ghanaian kitchen. That one smell planted the seeds for Spices of Africa being the whole continent, not just Ghana."
+
+*On-screen: "FOUND IN TUT'S TOMB" then "NITER KIBBEH / 20 MIN / ONE POT" · B-roll: golden butter through muslin, fenugreek toasting; then the real tin/jar, lid being cracked open*
 
 ### 2 · Geography & Origin
-Ethiopia, Somalia, Eritrea — the Horn of Africa. Addis Ababa is home to
-Africa's largest spice market. The signature spices here are korarima —
-that's Ethiopian or "false" cardamom — fenugreek, chilli pepper, true
-cardamom, cumin, and coriander.
+Ethiopia, Somalia, Eritrea — the Horn of Africa, and Addis Ababa has Africa's largest spice market. The signature spices: korarima — Ethiopian or "false" cardamom — fenugreek, chilli, true cardamom, cumin and coriander.
 
 *On-screen: "Addis Ababa — Africa's largest spice market" · B-roll: map
 graphic, spice market stalls*
@@ -124,13 +122,7 @@ stirred in, doro wat plated*
 ### Africa Link / Throughline Close
 *(Pairs with product shots of all three Fudi People lines)*
 
-That tin of berbere is still sitting on my shelf, and it's part of why I
-can say this properly now. Here's what gets me about fenugreek — it didn't
-stay in one place. Same seed, cattle fodder in Rome, medicine in medieval
-Europe, the base of Ethiopia's niter kibbeh, and now it's in curry powders
-all over the world. One seed, three continents — Africa, South Asia, East
-Asia — which is exactly what Fudi People is: one brand, three regions, all
-carrying the same instinct forward.
+Cattle fodder in Rome. A pharaoh's tomb. Ethiopia's butter. And now curry powders all over the world. One seed, three continents — Africa, South Asia, East Asia — which is exactly what Fudi People is: one brand, three regions, all carrying the same instinct forward.
 
 *On-screen: "One seed. Three continents. One brand." · B-roll: product
 shots of all three Fudi People lines*
