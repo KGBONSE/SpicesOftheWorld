@@ -7,6 +7,9 @@
 set -e
 cd "$(dirname "$0")"
 OUT="$(cd .. && pwd)"
+# Windows (Git Bash): Edge needs a C:/... path, not /c/...
+OUTW="$(cygpath -m "$OUT" 2>/dev/null || echo "$OUT")"
+PY="$(command -v python3 || command -v python)"
 
 # --- find a headless browser -----------------------------------------------
 EDGE=""
@@ -23,13 +26,13 @@ done
 shot() { # html-basename  png-basename  scale  w  h
   "$EDGE" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor="$3" \
     --default-background-color=00000000 --virtual-time-budget=9000 --window-size="$4","$5" \
-    --screenshot="$OUT/$2" "file:///$OUT/$1" 2>&1 | grep -iE 'fail' | grep -vi task_manager || true
+    --screenshot="$OUTW/$2" "file:///$OUTW/$1" 2>&1 | grep -iE 'fail' | grep -vi task_manager || true
   echo "  $2"
 }
 
-python3 build_africa.py
-python3 build_southasia.py
-python3 build_eastasia.py
+"$PY" build_africa.py
+"$PY" build_southasia.py
+"$PY" build_eastasia.py
 
 for r in africa southasia eastasia; do
   shot "${r}-label.html" "${r}-label.png"              1.4 1000 1230
@@ -37,7 +40,7 @@ for r in africa southasia eastasia; do
 done
 
 for r in africa southasia eastasia; do
-  python3 build_bottle.py "${r}-label.png" "${r}-bottle.html"
+  "$PY" build_bottle.py "${r}-label.png" "${r}-bottle.html"
   shot "${r}-bottle.html" "${r}-bottle-mockup.png"     1   1200 1200
 done
 echo "done -> $OUT"

@@ -9,7 +9,7 @@ what these produce — edit the scripts here, not the generated HTML.
 | Script | Produces (in `../`) |
 |---|---|
 | `build_africa.py` | `africa-label.html` — heart/rooster emblem, kente side-borders |
-| `build_southasia.py` | `southasia-label.html` — seated Buddha, ghost-face bg, `मिर्च का तेल` |
+| `build_southasia.py` | `southasia-label.html` — peacock in maroon disc, `मिर्च का तेल` |
 | `build_eastasia.py` | `eastasia-label.html` — coiled dragon, cloud pattern, `辣油` |
 | `build_bottle.py <label.png> <out.html>` | a clear-glass 150 ml bottle mockup wrapping the given flat label PNG |
 | `render_all.sh` | runs all of the above + renders every PNG (web 1400px, print 2600px, bottle 1200px) |
@@ -17,7 +17,7 @@ what these produce — edit the scripts here, not the generated HTML.
 
 ## Inputs (all committed, not regenerated here)
 
-- `../fudi-heart-emblem.svg`, `../fudi-buddha-emblem.svg`, `../fudi-dragon-emblem.svg`
+- `../fudi-heart-emblem.svg`, `../fudi-peacock-emblem.svg`, `../fudi-dragon-emblem.svg`
   — the emblems, vectorised (with `vtracer`) from Kofi's concept art. The
   dragon is deliberately one flat tone; see `../README.md`.
 - `../../../brand-assets/logo/fudi-people-logo-black-bold.png` (Africa) and

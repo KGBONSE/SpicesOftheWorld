@@ -10,7 +10,7 @@ razor-sharp vector emblems.
 |---|---|---|---|
 | Africa | heart / rooster (Adinkra-style) | — (kente borders instead) | `SOTW-AFR-CHILLIOIL` (id 2226) |
 | East Asia | coiled dragon | 辣油 (là yóu — "chilli oil") | `SOTW-EAS-CHILLIOIL` (id 2241) |
-| South Asia | seated Buddha | मिर्च का तेल (mirch ka tel — "chilli oil") | `SOTW-SAS-CHILLIOIL` (id 2250) |
+| South Asia | peacock in a maroon disc (replaced the seated Buddha 2026-11-23) | मिर्च का तेल (mirch ka tel — "chilli oil") | `SOTW-SAS-CHILLIOIL` (id 2250) |
 
 The concept's South Asia line read "(là jiāo yóu)" — that is romanised
 **Mandarin**, not an Indian language. Replaced with Hindi Devanagari per

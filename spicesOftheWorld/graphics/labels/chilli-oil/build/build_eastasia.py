@@ -22,7 +22,7 @@ CLOUDS_B64 = base64.b64encode(CLOUDS.encode()).decode()
 HTML = f'''<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/>
 <title>Fudi People &mdash; Chilli Oil with Spices of East Asia (label)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Ma+Shan+Zheng&family=Sacramento&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Playfair+Display:wght@900&family=Ma+Shan+Zheng&family=Sacramento&display=swap" rel="stylesheet">
 <style>
   *{{margin:0;padding:0;box-sizing:border-box}}
   html,body{{width:100%;height:100%}}
@@ -35,19 +35,18 @@ HTML = f'''<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/>
   .ghost img{{width:100%;display:block;filter:brightness(0) saturate(100%) invert(9%) sepia(70%) saturate(3000%) hue-rotate(350deg)}}
   .ghost.tl{{width:520px;left:-190px;top:60px}}
   .ghost.br{{width:520px;right:-190px;bottom:120px;transform:scaleX(-1)}}
-  .frame{{position:absolute;inset:16px;border:10px solid #7d1e12;z-index:4}}
-  .frame::after{{content:"";position:absolute;inset:5px;border:2px solid rgba(125,30,18,.55)}}
+  .frame{{position:absolute;inset:18px;border:5px solid #7d1e12;z-index:4}}
+  .frame::after{{content:"";position:absolute;inset:9px;border:2px solid rgba(125,30,18,.7)}}
   .col{{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
     padding:58px 90px 76px}}
   .logo{{width:30%;margin-bottom:14px}}
   .disc{{position:relative;width:55%;aspect-ratio:1/1;border-radius:50%;background:#e0401f;
     display:flex;align-items:center;justify-content:center;
     box-shadow:0 0 0 6px rgba(125,30,18,.9), inset 0 0 40px rgba(120,20,10,.4);margin-bottom:8px}}
-  .disc img{{width:96%}}
-  .title{{font-size:124px;line-height:.9;color:#f7edd6;text-shadow:0 3px 0 rgba(125,30,18,.55)}}
-  .cjk{{font-family:"Ma Shan Zheng",cursive;font-size:86px;line-height:1;color:#f7edd6;margin-top:2px;
-    text-shadow:0 3px 0 rgba(125,30,18,.5)}}
-  .sub{{font-family:"Sacramento",cursive;font-size:50px;line-height:1;color:#ffe2b0;margin-top:12px}}
+  .disc img{{width:96%;filter:brightness(0) invert(1)}}
+  .title{{font-family:"Playfair Display",serif;font-weight:900;font-style:normal;font-size:112px;line-height:1;color:#1c0f0a}}
+  .cjk{{font-family:"Ma Shan Zheng",cursive;font-size:86px;line-height:1;color:#1c0f0a;margin-top:2px}}
+  .sub{{font-family:"Sacramento",cursive;font-size:50px;line-height:1;color:#3a1a0e;margin-top:12px}}
   .spacer{{display:none}}
 </style></head><body>
 <div class="label">
