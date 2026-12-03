@@ -59,3 +59,13 @@ output and can be edited directly.
   — front only, same as the spice-jar label system.
 - Chilli oil is `150 ml`; the spice jars are a separate `NET WT 50g`
   packaging decision (`docs/product-catalog-notes.md`).
+
+## Chilli Oil Rub jars (updated 2026-11-23)
+
+`<region>-rub-label.*` reuse the chilli-oil label with the title "Chilli Oil Rub"
+(`build/build_rub.py labels`). `<region>-rub-jar-mockup.png` (1200×1200) now matches
+Kofi's real rub jar (photo 2026-11-23): squat round glass jar, rounded shoulders, short
+flat black screw lid, dark chilli oil packed with seeds, flakes and leaves
+(`build/build_rub.py jars`, rendered with headless Chromium at 1200×1200).
+`rub-jars-lineup.png` shows all three side by side. Jar capacity, net weight and price
+are not on the label yet: still to confirm with Kofi.
