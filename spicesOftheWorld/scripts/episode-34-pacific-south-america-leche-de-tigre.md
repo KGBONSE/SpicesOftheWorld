@@ -1,5 +1,11 @@
 # Episode 34 — The Americas: Pacific South America — Leche de Tigre, Closing the Sub-Arc and Season 1
 
+> **Packaging + history gaps (audit 2026-12-03 — script not rewritten):**
+> - Packaging options (5 titles, 3 thumbnail concepts, 2 hooks, curiosity gap): **missing** — fill `docs/packaging-checklist.md` before filming.
+> - Opening: no shock-fact → promise → memory opening yet (shock fact in first 5 s, promise, memory at ~15-30 s).
+> - History section (~9 lines of prose): no sources marked, no VERIFY list at the end, check it has 2+ specific facts (date/place/route/person) and add Kofi's story thread (Makola Market / Sidcup farm / Ghana roots); Agent 2's 3-5 lesser-known facts not yet added.
+> - Open personal-memory placeholders ([NEEDS KOFI]/[DRAFT]): 3 — never invent these.
+
 Sixth and final episode of the Americas sub-arc, closing what Episode 9
 (the Caribbean) opened. Also the final episode of the entire Season 1
 roadmap — Africa (8 episodes), the Middle East sub-arc (8), the South

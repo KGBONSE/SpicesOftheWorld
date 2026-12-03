@@ -1,5 +1,11 @@
 # Episode 27 — East Asia: East China — Nanjing Spice Bag
 
+> **Packaging + history gaps (audit 2026-12-03 — script not rewritten):**
+> - Packaging options (5 titles, 3 thumbnail concepts, 2 hooks, curiosity gap): **missing** — fill `docs/packaging-checklist.md` before filming.
+> - Opening: no shock-fact → promise → memory opening yet (shock fact in first 5 s, promise, memory at ~15-30 s).
+> - History section (~7 lines of prose): no sources marked, no VERIFY list at the end, check it has 2+ specific facts (date/place/route/person) and add Kofi's story thread (Makola Market / Sidcup farm / Ghana roots); Agent 2's 3-5 lesser-known facts not yet added.
+> - Open personal-memory placeholders ([NEEDS KOFI]/[DRAFT]): 1 — never invent these.
+
 Fourth of six East Asia episodes, continuing the sub-arc opened in
 Episode 24. Grounded in `knowledge-base/regional/east-asia-spice-notes.md`
 (East China section) and Ginger's profile in

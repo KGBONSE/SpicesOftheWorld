@@ -159,3 +159,11 @@ Update this file as new voice recordings are analysed. It's the pattern
 that matters — there's no need to track or reference specific source
 recording files here (raw transcripts live separately in
 `voice-recording-transcripts.md` for traceability).
+
+## Hook exception (added 2026-12-03)
+
+The "unhurried, never punchy" rules above govern narration. The one
+deliberate exception is the **shock fact** — a single short, concrete line
+in the first 5 seconds of an episode (then a one-line promise, then
+Kofi's own memory at about 15-30 seconds). Everything after it returns to
+this voice. See "YouTube growth rules" in `CLAUDE.md`.

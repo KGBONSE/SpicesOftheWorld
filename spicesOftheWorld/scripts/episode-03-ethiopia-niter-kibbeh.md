@@ -1,5 +1,12 @@
 # Episode 3 — Ethiopia & the Horn of Africa: Fenugreek, Korarima & Niter Kibbeh
 
+> **Packaging + history gaps (audit 2026-12-03 — script not rewritten):**
+> - Packaging options (5 titles, 3 thumbnail concepts, 2 hooks, curiosity gap): **missing** — fill `docs/packaging-checklist.md` before filming.
+> - Opening: has a shock fact → promise → memory opening; memory still needs Kofi's real detail.
+> - History section (~8 lines of prose): no sources marked, no VERIFY list at the end, check it has 2+ specific facts (date/place/route/person) and add Kofi's story thread (Makola Market / Sidcup farm / Ghana roots); Agent 2's 3-5 lesser-known facts not yet added.
+> - Open personal-memory placeholders ([NEEDS KOFI]/[DRAFT]): 3 — never invent these.
+> - 3 line(s) mention health/medicinal terms — review so nothing reads as a health claim in the title, thumbnail or narration.
+
 First episode outside West Africa — a good one to have real measurements
 for once. Grounded in `knowledge-base/regional/africa-spice-notes.md`
 (Horn of Africa section) and Fenugreek's full profile in

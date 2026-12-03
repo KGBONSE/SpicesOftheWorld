@@ -198,6 +198,60 @@ earlier chats.
 - See `docs/open-tasks.md` for the current, maintained task list and
   `docs/project-context-brief.md` for a fuller narrative handoff doc
 
+## YouTube growth rules (added 2026-12-03)
+
+Two principles apply to every script, title, thumbnail and edit session.
+
+**Principle 1 — Packaging first, perfection last.** Roughly 80% of effort
+goes on the idea and packaging (idea, title, thumbnail, thumbnail words,
+first 30 seconds) and 20% on recording and editing. Done beats perfect.
+
+**Principle 2 — More history in every video.** Every episode carries a
+strong history thread: where the spice or dish came from, the trade
+routes, who used it first, how it travelled. It is told through Kofi's
+farmer-founder story (Makola Market, the Sidcup farm, Ghana roots), never
+as a lecture. Spell it **Makola Market**.
+
+Full workflow, the 36-trigger title menu and the 30-second check:
+`.claude/skills/fudi-video-packaging/SKILL.md`. Per-episode fill-in
+template: `docs/packaging-checklist.md`. Existing videos:
+`docs/retrofit-workflow.md`.
+
+### Rules
+
+1. **Packaging before script.** Before any script work, produce: 5 title
+   options (each labelled with its triggers), 3 thumbnail concepts with
+   2-4 words of thumbnail text each, and 2 first-30-second hooks. At least
+   one title/thumbnail pair uses a deliberate curiosity gap that the video
+   pays off.
+2. **Title rules.** One Feel trigger plus at most one more. Under 50
+   characters. A number only when the number is the story. The thumbnail
+   adds to the title and never repeats it. The video delivers the promise
+   in the first 30 seconds. Nothing untrue or unsourced.
+3. **The four make-or-break items** are the thumbnail, the thumbnail
+   words, the title and the first 30 seconds. Check all four before
+   anything else.
+4. **Hook order:** shock fact first (first 5 seconds), then a one-line
+   promise, then Kofi's own memory at about 15-30 seconds. The shock fact
+   is a deliberate short exception to the "unhurried, never punchy"
+   narration rule in `docs/brand-voice.md`; everything after it returns to
+   Kofi's usual voice.
+5. **History beat.** Every script includes a history beat with at least 2
+   specific facts (dates, places, trade routes, people). Mark each fact
+   with its source, or flag it `VERIFY` if unsourced. Never invent history
+   or personal memories. List all VERIFY items at the end of each script.
+   Sources go in the notes block only, never in narration (the existing
+   citation rule still applies: spoken attribution only, no book or
+   author named).
+6. **History is told through Kofi's story and voice** — memory-first, the
+   "planted the seeds for..." motif — never a dry lecture.
+7. **No health claims** (UK food health-claims rules) in titles, thumbnails
+   or scripts. The knowledge base's Health Benefits sections are background
+   only and do not go into scripts.
+8. **Editing is "good enough to publish":** one edit pass plus one review
+   pass. No endless re-cuts. If a request is about editing polish, remind
+   Kofi of the 80/20 split and push to publish.
+
 ## Marketing team (added 2026-09-21)
 
 Four marketing agents (Social & Shorts, Email & Wholesale, SEO & Website,
