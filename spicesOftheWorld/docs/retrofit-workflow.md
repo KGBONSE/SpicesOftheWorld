@@ -37,4 +37,14 @@ propose a re-cut of the opening to the shock fact → promise → memory order
 
 | Date | Video | Element changed | Old | New | CTR before → after | Retention 0:30 before → after | Keep? |
 |---|---|---|---|---|---|---|---|
-| | | | | | | | |
+| 2026-12-03 | Ep 1 | Title only (thumbnail "THE SPICE EUROPE FORGOT" unchanged) | Suya & Chinchinga: The Forgotten Spice Ghana and Nigeria Share | Grains of Paradise: Suya & Chinchinga Secret | 6.0% → | 58% (mid-Nov reading) → | check 2026-12-31 |
+| 2026-12-03 | Ep 2 | Title only (thumbnail "NOT NIGERIA. NOT GHANA. SO WHICH ONE?" unchanged) | Jollof Didn't Start in Nigeria or Ghana... (full old title not captured) | Jollof Rice Recipe: Where It All Really Began | 2.3% → | about 50% (read off graph) → | check 2026-12-31 |
+
+**Ep 2 baseline, since published (15 Nov to 3 Dec 2026):** 873 impressions,
+2.3% CTR, 98 views, 28 unique viewers, 1.2 watch hours, average view duration
+about 2:00 of 17:20 (11% viewed). About half of viewers gone within the first
+30 seconds. Next candidate change, after judging the title: the opening.
+
+**Ep 1 baseline, 28 days (5 Nov to 2 Dec 2026):** 200 impressions, 6.0% CTR,
+34 views, 15 unique viewers. **Since published:** 999 impressions, 4.8% CTR,
+average view duration 2:31 of 8:53. Traffic is too low for a firm verdict.

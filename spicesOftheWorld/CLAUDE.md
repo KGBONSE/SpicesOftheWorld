@@ -219,8 +219,8 @@ template: `docs/packaging-checklist.md`. Existing videos:
 
 ### Rules
 
-1. **Packaging before script.** Before any script work, produce: 5 title
-   options (each labelled with its triggers), 3 thumbnail concepts with
+1. **Packaging before script.** Before any script work, produce: 10 title
+   options, narrowed to a top 3 (each labelled with its triggers), 3 thumbnail concepts with
    2-4 words of thumbnail text each, and 2 first-30-second hooks. At least
    one title/thumbnail pair uses a deliberate curiosity gap that the video
    pays off.
@@ -236,8 +236,11 @@ template: `docs/packaging-checklist.md`. Existing videos:
    is a deliberate short exception to the "unhurried, never punchy"
    narration rule in `docs/brand-voice.md`; everything after it returns to
    Kofi's usual voice.
-5. **History beat.** Every script includes a history beat with at least 2
-   specific facts (dates, places, trade routes, people). Mark each fact
+5. **History is a main strand, not one beat** (Kofi, 2026-12-03). Plan about
+   a quarter of the video for it, built around at least one true story with
+   people, a place, a date and something at stake, plus at least 2 other
+   specific facts (dates, places, trade routes, people). Tease the story in
+   the first 30 seconds. Mark each fact
    with its source, or flag it `VERIFY` if unsourced. Never invent history
    or personal memories. List all VERIFY items at the end of each script.
    Sources go in the notes block only, never in narration (the existing

@@ -1,165 +1,138 @@
-# Episode 3 — Ethiopia & the Horn of Africa: Fenugreek, Korarima & Niter Kibbeh
+# Episode 3: Ethiopia, Fenugreek and Niter Kibbeh
 
-> **Packaging + history gaps (audit 2026-12-03 — script not rewritten):**
-> - Packaging options (5 titles, 3 thumbnail concepts, 2 hooks, curiosity gap): **missing** — fill `docs/packaging-checklist.md` before filming.
-> - Opening: has a shock fact → promise → memory opening; memory still needs Kofi's real detail.
-> - History section (~8 lines of prose): no sources marked, no VERIFY list at the end, check it has 2+ specific facts (date/place/route/person) and add Kofi's story thread (Makola Market / Sidcup farm / Ghana roots); Agent 2's 3-5 lesser-known facts not yet added.
-> - Open personal-memory placeholders ([NEEDS KOFI]/[DRAFT]): 3 — never invent these.
-> - 3 line(s) mention health/medicinal terms — review so nothing reads as a health claim in the title, thumbnail or narration.
+**Title:** The Secret Under Ethiopia's National Dish
+**Thumbnail:** pot of doro wat, words NOT THE CHICKEN
+**Target length:** 8 to 10 minutes. No logo, music sting, "welcome back" or
+self-introduction before 0:30.
 
-First episode outside West Africa — a good one to have real measurements
-for once. Grounded in `knowledge-base/regional/africa-spice-notes.md`
-(Horn of Africa section) and Fenugreek's full profile in
-`knowledge-base/spice-profiles/core-profiles-master.md`
+## 1. Opening
 
-## 1. Opening — shock fact, promise, memory (new opening, locked draft 20 Nov)
+**Shock fact (0:00-0:08)**
 
-Replaces the old Personal Hook. Structure: shock fact -> promise -> real memory.
-Everything in [REAL: ...] is Kofi's to fill in. If the berbere-tin memory is NOT
-true, replace the memory block with another true memory. Do not film the placeholder.
+"Under Ethiopia's national dish is a seed that was found in Tutankhamun's tomb.
+It's called fenugreek."
 
-**Shock fact (0:00-0:05)** — talking to camera or voiceover over B-roll (golden butter strained through muslin, fenugreek seeds toasting). No music, no logo, no "welcome back".
+**Promise (0:08-0:15)**
 
-"Romans fed this seed to cattle. Egypt buried it with a pharaoh. And in Ethiopia, it sits under the national dish."
+"Today I'm cooking it into niter kibbeh, the spiced butter that goes into doro wat."
 
-**Promise (0:05-0:15)**
+**The tease (0:15-0:30)** (no memory beat in this episode: Kofi's choice)
 
-"That seed is fenugreek, and today I'm making the butter it lives in: niter kibbeh. Twenty minutes, one pot. By the end you'll know why it's in half the curry powders on earth."
+"This little seed has been buried with a king, fed to cows, and once poured,
+boiling, on Roman soldiers. Here's how. Then we cook."
 
-**Your memory (0:15-0:30)** — object first.
+**On screen:** "FOUND IN TUT'S TOMB" (0:00) / "FENUGREEK" (0:06) / "NITER KIBBEH" (0:10)
+**B-roll:** doro wat in the pot, fenugreek seeds in your hand, golden butter pouring
 
-"I first smelled where this comes from years ago, at [REAL: where / who / what year]. [REAL: what the trader did or said, one concrete detail, e.g. he cracked the lid before I'd paid.] Deep, smoky, nothing like my own Ghanaian kitchen. That one smell planted the seeds for Spices of Africa being the whole continent, not just Ghana."
+## 2. History, part one: the seed's journey (0:30-1:45)
 
-**[ON-SCREEN TEXT]:** "FOUND IN TUT'S TOMB" (0:00) / "NITER KIBBEH · 20 MIN · ONE POT" (0:05)
-**[B-ROLL]:** Shock fact: butter through muslin, fenugreek toasting. Memory: the real tin/jar, lid being cracked open.
+"The oldest fenugreek seeds anyone has found came out of the ground in Iraq,
+charred, from around 4000 BC.
 
-## 2. Geography & Origin
+Dried seeds were in Tutankhamun's tomb in Egypt.
 
-(Shrunk to one beat — the opening already set the scene.)
+And the Romans? One of their farming writers, Cato, lists it next to clover as
+something you grow to feed your cattle. That's even in the name. Fenugreek comes
+from the Latin for 'Greek hay'.
 
-Ethiopia, Somalia, Eritrea — the Horn of Africa, and Addis Ababa has Africa's largest spice market. The signature spices: korarima — Ethiopian or "false" cardamom — fenugreek, chilli, true cardamom, cumin and coriander.
+## History, part two: the siege (1:45-3:00)
 
-**[ON-SCREEN TEXT]:** "Addis Ababa — Africa's largest spice market"
-**[B-ROLL]:** Map graphic, spice market stalls
+"Now it's the year 67. A hill town in Galilee called Jotapata is surrounded by
+the Roman army.
 
-## 3. Trade & Migration History
+The Romans push wooden boarding ramps up to the walls and start to climb.
 
-Fenugreek might be the oldest spice we've covered yet — the earliest seeds
-ever found came from an archaeological site in Iraq, dating back to 4000
-BCE. They turned up in Tutankhamun's tomb in Egypt too. By Roman times it
-was so common it was just cattle fodder — that's actually where the name
-comes from, Latin for "Greek hay." A Greek physician called Dioscorides
-wrote about it as a spice crop in the 1st century CE. These days it's a
-staple across Iran, West Asia, India, Sri Lanka — and it's spread
-worldwide through commercial curry powder, where it's a key ingredient.
+The people inside boil fenugreek. If you've ever soaked these seeds, you know
+what happens: they turn slippery. They pour it, boiling, over the boards.
 
-**[ON-SCREEN TEXT]:** "Fenugreek seeds found in Tutankhamun's tomb"
-**[B-ROLL]:** Historical map/timeline graphic
+Soldiers can't keep their feet. Those going up fall. Those going down fall. And
+by evening the Roman general calls them off.
 
-## 4. The Science
+We know this because the man commanding the town, Josephus, wrote it down. It
+didn't save them. The town fell. But for one day, this seed held back Rome."
 
-Fenugreek's flavour comes down to a compound called sotolon — sweet, like
-maple syrup or caramel. There's woody caryophyllene in there too, and if
-you toast the seeds before using them, you get these nutty, roasted,
-almost coffee-and-chocolate notes from compounds called pyrazines. That's
-the move — toast them first.
+**On screen:** "AD 67 · Jotapata, Galilee" / "Source of the story: an eyewitness"
+**B-roll:** soaked seeds turning to gel in your hand, spoon lifted to show it, map
 
-And fenugreek's one of the better-supported spices in this whole
-series health-wise — research genuinely backs it for blood sugar, which
-is exactly the kind of everyday benefit worth knowing sits inside
-something this old. It's in good company here, too: the turmeric that
-colours niter kibbeh has real trial evidence for joint pain, cumin brings
-its own digestive and metabolic research, and ginger is about the
-best-backed spice going for settling the stomach.
+## History, part three: back to the kitchen (3:00-3:30)
 
-**[ON-SCREEN TEXT]:** "Sotolon = the maple-syrup note" / "Toast the seeds first" / "Fenugreek: blood sugar · Turmeric: joint pain · Ginger: digestion"
-**[B-ROLL]:** Seeds toasting in a pan, close-up
+"Animal feed in one place, buried with a king in another, a weapon in a third.
+Today it's in the
+kitchens of Iran, India, Sri Lanka and Ethiopia, and in the curry powder that
+may be sitting in your cupboard."
 
-## 5. The Blend — Niter Kibbeh
+**On screen (part one):** "Iraq, about 4000 BC" / "Egypt: Tutankhamun's tomb" / "Latin: Greek hay"
+**B-roll:** simple map, seeds close-up
 
-This is Ethiopia's spiced clarified butter, and for once I've actually got
-real measurements for you. Melt 500 grams of unsalted butter with chopped
-onion, garlic, grated ginger, fenugreek seeds, ground cumin, korarima or
-cardamom seeds, turmeric, dried oregano, basil, and sage. Simmer it for 20
-minutes, then strain it through muslin.
+## 3. Toast it first (3:30-4:15)
 
-**[ON-SCREEN TEXT]:** "NITER KIBBEH: 500g butter + onion, garlic, ginger, fenugreek, cumin, korarima/cardamom, turmeric, oregano, basil, sage — simmer 20 min, strain"
-**[B-ROLL]:** Butter melting, spices going in, straining through muslin
+"Smell these raw. Now watch what heat does.
 
-## 6. The Dish — Doro Wat
+The sweet note in fenugreek comes from a compound called sotolon. Think maple
+syrup or caramel. Toast the seeds gently and you also get nutty, roasted notes,
+a bit like coffee. So we toast first. Keep the heat low and keep them moving,
+because burnt fenugreek turns harsh."
 
-Niter kibbeh isn't a finished dish on its own — it's the base under
-Ethiopia's most famous stews. Kitfo, the minced-beef dish, gets it
-stirred straight through; misir wat, the red lentil stew, leans on it
-too. But the dish it's most identified with is doro wat, Ethiopia's
-national chicken stew — so that's the one we're building today.
+**On screen:** "Sotolon = the maple-syrup note" / "Toast first, low heat"
+**B-roll:** seeds in a dry pan, colour changing
 
-**[ON-SCREEN TEXT]:** "Niter kibbeh also builds: kitfo (minced beef) · misir wat (lentil stew)"
-**[B-ROLL]:** Stew simmering, niter kibbeh being stirred in, doro wat plated
+## 4. Make the niter kibbeh (4:15-6:15)
 
-## Africa Link / Throughline Close
+"500 grams of unsalted butter. Melt it slowly. In go onion, garlic and grated
+ginger, then the toasted fenugreek, cumin, korarima or cardamom, turmeric, dried
+oregano, basil and sage.
 
-Cattle fodder in Rome. A pharaoh's tomb. Ethiopia's butter. And now curry powders all over the world. One seed, three continents — Africa, South Asia, East Asia — which is exactly what Fudi People is: one brand, three regions, all carrying the same instinct forward.
+Keep it on a gentle simmer for 20 minutes. You don't want it to brown hard.
+Then strain it through muslin. Careful, it's very hot.
 
-**[ON-SCREEN TEXT]:** "One seed. Three continents. One brand."
-**[B-ROLL]:** Product shots of all three Fudi People lines
+Look at that colour."
 
-## Closing CTA
+[NEEDS KOFI: your amounts for every ingredient except the butter. Weigh them as
+you test it.]
 
-"Full written recipe and the exact blend I used are up at fudipeople.com."
+**On screen:** the full ingredient list with amounts / "20 minutes, gentle"
+**B-roll:** each ingredient going in, straining, the finished jar
 
-**[ON-SCREEN TEXT]:** "Recipe + get the blend — fudipeople.com"
+## 5. Doro wat (6:15-9:15)
 
----
+"This butter isn't the dish. It's what's under it. It goes into kitfo, the minced
+beef, and misir wat, the red lentil stew. But today it's doro wat: chicken and
+eggs, slow-cooked with a lot of onion and berbere."
 
-## Status
+[NEEDS KOFI: your doro wat method and amounts, step by step, from your test cook.
+Say what you see, smell and hear at each step.]
 
-Full draft, ready to read/shoot except the hook. This is the first episode
-with exact measurements straight from the source — no test-cooking
-needed for the blend. Every other fact traces to
-`knowledge-base/regional/africa-spice-notes.md` and Fenugreek's profile in
-`knowledge-base/spice-profiles/core-profiles-master.md`.
+**On screen:** step names and amounts
+**B-roll:** onions cooking down, berbere going in, niter kibbeh stirred through,
+chicken, eggs, plating, first taste
 
-Open item: lock in your own real detail for the Personal Hook draft below
-(marked `[DRAFT]`) — the tin/jar, trader, market, and year are all
-invented as a placeholder, not from Kofi.
+## 6. Close (9:15-9:45)
 
-**2026-07-25:** The Dish section previously named no specific final dish
-(just "Ethiopia's stews") — per the new episode framework beat 5 pattern,
-added quick mentions of kitfo and misir wat, then named doro wat
-specifically as the dish to cook. General culinary knowledge (doro wat as
-Ethiopia's national dish, kitfo/misir wat both commonly built on niter
-kibbeh), not from the book — worth a source check before filming since
-this goes further than the source material did.
+"Cattle feed. A king's tomb. A siege. And the butter under Ethiopia's national dish. Same
+little seed.
 
-**2026-07-27:** Added a Health Benefits line to The Science section
-(blood sugar research), sourced from Fenugreek's own profile in
-`knowledge-base/spice-profiles/core-profiles-master.md` — external
-research, not from the book.
+Next time you see fenugreek on a label, you'll know it's been somewhere.
 
-**2026-07-27:** Replaced the Intro (~10 sec) line with Kofi's own
-Addis Ababa marketplace cold open (berbere, chillies, cardamom, coriander,
-"the heartbeat of Ethiopia's culinary heritage"). The Personal Hook below
-is still open — this new Intro doesn't replace it, since it's an
-atmospheric scene-setter rather than a first-person memory.
+The written recipe is at fudipeople.com."
 
-**2026-07-27:** Drafted the Personal Hook itself (berbere tin/London
-trader memory, per the suggested direction already in this file) and
-echoed the same image at the top of the Africa Link close. Marked
-`[DRAFT]`, not `[NEEDS KOFI]` — every specific detail (the tin, the
-trader, London, the year) is invented as a starting point, not a real
-Kofi memory, so swap in your own before this locks.
+**On screen:** "Recipe: fudipeople.com"
+**B-roll:** tasting shot, then the seeds in your hand again
 
-**2026-11-22:** Applied the new opening patch (`episode-03-ethiopia-new-opening`,
-locked draft 20 Nov): shock fact -> promise -> real memory replaces the old
-Personal Hook; Geography shrunk to one beat; Throughline Close now mirrors the
-opening (the berbere-tin callback was dropped from the close, since the tin
-memory is unverified). Still open before filming: real memory detail (or a
-different true memory); source-check Tutankhamun's tomb claim, "Addis Ababa,
-Africa's largest spice market", and doro wat / kitfo / misir wat; decide whether
-to cut/soften the blood sugar / joint pain / digestion lines in The Science
-(check UK health-claims rules); pick title and thumbnail words. Title options:
-"The Butter Under Every Ethiopian Stew" | "The Seed Buried With Tutankhamun
-(It's in Your Curry Powder)" | "Niter Kibbeh: Ethiopia's Spiced Butter, Made
-Properly". Thumbnail (no face): jar of golden butter plus seeds; words SPICED
-BUTTER | FOUND IN TUT'S TOMB | THE SEED PHARAOHS KEPT.
+## VERIFY before filming
+
+| Claim | Status |
+|---|---|
+| Charred seeds in Iraq, about 4000 BC | Checked: Wikipedia "Fenugreek" |
+| Seeds in Tutankhamun's tomb | Checked: Wikipedia "Fenugreek" |
+| Cato lists it as a crop to feed cattle | Checked: Wikipedia "Fenugreek" |
+| Name means "Greek hay" | Checked: Wikipedia "Fenugreek" |
+| Boiled fenugreek at the siege of Jotapata, AD 67 | Checked: Josephus, War of the Jews, Book 3 (penelope.uchicago.edu/josephus/war-3.html); his account only |
+| Doro wat uses niter kibbeh and berbere | Checked: diversivore.com/doro-wat |
+| Used in Iran, India, Sri Lanka; in curry powder | Knowledge base only |
+| Sotolon and toasting notes | Knowledge base only |
+| Doro wat as "national dish" | Widely said; not separately sourced |
+| Kitfo and misir wat use niter kibbeh | General knowledge; not checked |
+| Written recipe live on fudipeople.com | Publish it before the video |
+
+No health claims anywhere: narration, on-screen text, title or description.
+Never name the reference book or its author.

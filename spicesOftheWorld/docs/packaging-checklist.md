@@ -19,6 +19,13 @@ Copy this file per episode (e.g. `docs/packaging/ep03.md`) and fill it in
 | 3 | | | | |
 | 4 | | | | |
 | 5 | | | | |
+| 6 | | | | |
+| 7 | | | | |
+| 8 | | | | |
+| 9 | | | | |
+| 10 | | | | |
+
+**Top 3:**
 
 **Chosen title:**
 
