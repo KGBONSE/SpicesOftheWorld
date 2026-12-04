@@ -24,8 +24,7 @@ It's called fenugreek."
 
 **The tease (0:15-0:30)** (no memory beat in this episode: Kofi's choice)
 
-"This little seed has been buried with a king, fed to cows, and once poured,
-boiling, on Roman soldiers. And the butter we're making? For months of the
+"This little seed has been buried with a king, fed to cows, and used as a weapon against Rome. And the butter we're making? For months of the
 year, a lot of Ethiopians won't touch it. Here's why. Then we cook."
 
 **On screen:** "FOUND IN TUT'S TOMB" (0:00) / "FENUGREEK" (0:06) / "NITER KIBBEH" (0:10)

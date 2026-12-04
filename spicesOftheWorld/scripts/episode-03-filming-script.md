@@ -29,7 +29,7 @@ source of truth. No health claims anywhere.
 "Today I'm cooking it into niter kibbeh, the spiced butter that goes into doro wat."
 
 **Tease (0:15-0:30)**
-"This little seed has been buried with a king, fed to cows, and once poured, boiling, on Roman soldiers. And the butter we're making? For months of the year, a lot of Ethiopians won't touch it. Here's why. Then we cook."
+"This little seed has been buried with a king, fed to cows, and used as a weapon against Rome. And the butter we're making? For months of the year, a lot of Ethiopians won't touch it. Here's why. Then we cook."
 
 *On-screen: "FOUND IN TUT'S TOMB" / "FENUGREEK" / "NITER KIBBEH" · B-roll: doro wat in the pot, seeds in your hand, butter pouring*
 

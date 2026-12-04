@@ -3,8 +3,7 @@ It's called fenugreek.
 
 Today I'm cooking it into niter kibbeh, the spiced butter that goes into doro wat.
 
-This little seed has been buried with a king, fed to cows, and once poured,
-boiling, on Roman soldiers. And the butter we're making? For months of the
+This little seed has been buried with a king, fed to cows, and used as a weapon against Rome. And the butter we're making? For months of the
 year, a lot of Ethiopians won't touch it. Here's why. Then we cook.
 
 The oldest fenugreek seeds anyone has found came out of the ground in Iraq,
