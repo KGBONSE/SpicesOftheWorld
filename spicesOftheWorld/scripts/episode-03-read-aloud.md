@@ -3,8 +3,7 @@ It's called fenugreek.
 
 Today I'm cooking it into niter kibbeh, the spiced butter that goes into doro wat.
 
-This little seed has been buried with a king, fed to cows, and used as a weapon against Rome. And the butter we're making? For months of the
-year, a lot of Ethiopians won't touch it. Here's why. Then we cook.
+This little seed has been buried with a king, fed to cows, and used as a weapon against Rome. I'll tell you how while we cook.
 
 The oldest fenugreek seeds anyone has found came out of the ground in Iraq,
 charred, from around 4000 BC.
@@ -70,7 +69,7 @@ them round to East Africa in the 1500s. Ethiopians grew their own brown chilli f
 those plants, dried it, and blended it with their own spices, fenugreek and
 korarima among them. That planted the seeds for berbere.
 
-Remember I said a lot of Ethiopians won't touch this butter for months?
+One more thing about this butter. For months of the year, a lot of Ethiopians won't touch it.
 
 In the Orthodox Church, fasting means no meat, no eggs, no milk, and no butter. On
 Wednesdays and Fridays, and through long fasts before Christmas and Easter. For the

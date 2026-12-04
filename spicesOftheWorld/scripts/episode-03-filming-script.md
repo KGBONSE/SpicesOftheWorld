@@ -29,7 +29,7 @@ source of truth. No health claims anywhere.
 "Today I'm cooking it into niter kibbeh, the spiced butter that goes into doro wat."
 
 **Tease (0:15-0:30)**
-"This little seed has been buried with a king, fed to cows, and used as a weapon against Rome. And the butter we're making? For months of the year, a lot of Ethiopians won't touch it. Here's why. Then we cook."
+"This little seed has been buried with a king, fed to cows, and used as a weapon against Rome. I'll tell you how while we cook."
 
 *On-screen: "FOUND IN TUT'S TOMB" / "FENUGREEK" / "NITER KIBBEH" · B-roll: doro wat in the pot, seeds in your hand, butter pouring*
 
@@ -115,7 +115,7 @@ Look at that colour."
 *No camera needed, anywhere quiet. These go over the finished pot and the tasting.*
 
 ### 7d · The fast and the feast (8:50-9:30)
-"Remember I said a lot of Ethiopians won't touch this butter for months?
+"One more thing about this butter. For months of the year, a lot of Ethiopians won't touch it.
 
 In the Orthodox Church, fasting means no meat, no eggs, no milk, and no butter. On Wednesdays and Fridays, and through long fasts before Christmas and Easter. For the most devout, that's more than 200 days a year.
 

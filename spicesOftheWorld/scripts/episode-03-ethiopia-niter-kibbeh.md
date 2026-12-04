@@ -24,8 +24,7 @@ It's called fenugreek."
 
 **The tease (0:15-0:30)** (no memory beat in this episode: Kofi's choice)
 
-"This little seed has been buried with a king, fed to cows, and used as a weapon against Rome. And the butter we're making? For months of the
-year, a lot of Ethiopians won't touch it. Here's why. Then we cook."
+"This little seed has been buried with a king, fed to cows, and used as a weapon against Rome. I'll tell you how while we cook."
 
 **On screen:** "FOUND IN TUT'S TOMB" (0:00) / "FENUGREEK" (0:06) / "NITER KIBBEH" (0:10)
 **B-roll:** doro wat in the pot, fenugreek seeds in your hand, golden butter pouring
@@ -145,9 +144,9 @@ Say what you see, smell and hear at each step.]
 **B-roll:** onions cooking down, berbere going in, niter kibbeh stirred through,
 chicken, eggs
 
-**The fast and the feast (8:50-9:30)** (pays off the tease; voice over the finished pot)
+**The fast and the feast (8:50-9:30)** (voice over the finished pot)
 
-"Remember I said a lot of Ethiopians won't touch this butter for months?
+"One more thing about this butter. For months of the year, a lot of Ethiopians won't touch it.
 
 In the Orthodox Church, fasting means no meat, no eggs, no milk, and no butter. On
 Wednesdays and Fridays, and through long fasts before Christmas and Easter. For the
