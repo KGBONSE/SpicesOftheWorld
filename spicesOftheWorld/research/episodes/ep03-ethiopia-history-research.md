@@ -2,16 +2,19 @@
 
 Research only. Nothing here is in the script yet; Kofi picks what goes in.
 
+**Kofi's rule (4 Dec):** only history that relates to spices, food or the dish. Leave out gold, ivory,
+coins, empires etc. unless it has a real connection to spices. Lines marked CUT below are out.
+
 ## 1. Aksum and the Red Sea trade — SOLID
 - Kingdom of Aksum (northern Ethiopia/Eritrea), founded ~AD 100; height 3rd-6th centuries AD.
 - Port of Adulis (now Eritrea) received merchants from Egypt, Greece, Rome and Arabia; Aksum linked India and the Mediterranean. (Britannica Kids "Aksum")
-- Exported ivory, gold, emeralds; imported silk and spices. (Lumen Learning, SUNY World History)
-- Aksumite coins found in India and Sri Lanka. (World History Encyclopedia "Kingdom of Axum")
-- 3rd-century Persian prophet Mani named Aksum one of the world's four great empires with Rome, Persia and China. (Archaeology magazine, Jul/Aug 2023)
-- Script use: bridges the seed's journey to Ethiopia; strong "one of four great empires" line.
+- Imported spices (CUT: ivory, gold, emeralds, silk). (Lumen Learning, SUNY World History)
+- CUT: Aksumite coins in India and Sri Lanka. (World History Encyclopedia "Kingdom of Axum")
+- CUT: 3rd-century Persian prophet Mani named Aksum one of the world's four great empires with Rome, Persia and China. (Archaeology magazine, Jul/Aug 2023)
+- Script use: bridges the seed's journey to Ethiopia; Ethiopia sat on the spice route between India and the Mediterranean.
 
-## 2. Land of Punt — GOOD, but location debated (say "probably")
-- Egypt traded with Punt for at least 1,100 years: incense, gold, leopard skins, live baboons. (NSF)
+## 2. Land of Punt — OPTIONAL, weakest: incense, not spice; location debated
+- Egypt traded with Punt for at least 1,100 years: incense (CUT: gold, leopard skins, live baboons). (NSF)
 - Queen Hatshepsut's expedition is carved on her temple at Deir el-Bahri. (Wikipedia "Land of Punt"; PBS NOVA)
 - 2020 study of mummified baboon teeth (Dominy, Dartmouth): born in an area covering today's Ethiopia, Eritrea, Djibouti, Somalia, Yemen. Location still "provisional". (NSF; Archaeology magazine Dec 2020)
 - Script use: ties back to the Tutankhamun hook (Egypt). Must say "probably"/"scientists think".
