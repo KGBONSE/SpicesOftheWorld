@@ -251,7 +251,12 @@ template: `docs/packaging-checklist.md`. Existing videos:
 7. **No health claims** (UK food health-claims rules) in titles, thumbnails
    or scripts. The knowledge base's Health Benefits sections are background
    only and do not go into scripts.
-8. **Editing is "good enough to publish":** one edit pass plus one review
+8. **Subscribe ask in every script** (Kofi, 2026-12-05): once mid-video right
+   after the main history story pays off (never before 0:30), and one short line
+   in the close before the fudipeople.com line. Add a YouTube end screen with a
+   Subscribe button and the next/latest video. Episodes 4-34 get it when each is
+   next worked on.
+9. **Editing is "good enough to publish":** one edit pass plus one review
    pass. No endless re-cuts. If a request is about editing polish, remind
    Kofi of the 80/20 split and push to publish.
 

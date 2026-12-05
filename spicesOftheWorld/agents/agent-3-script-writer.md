@@ -80,6 +80,7 @@ Produce the output in this structure:
 - [ON-SCREEN TEXT] suggestions in brackets where relevant (these CAN be punchy/short — this is the one place short marketing-style phrasing is appropriate)
 - [B-ROLL] suggestions in brackets for what footage should accompany each section
 - A one-line [CTA] closing every script: "Full written recipe and the exact blend I used are up at fudipeople.com."
+- A subscribe ask, twice (Kofi, 2026-12-05): (1) once mid-video, straight after the main history story's payoff (never in the first 30 seconds), e.g. "If you like finding out where your food really comes from, subscribe. Every episode, I follow a spice like this one across the world."; (2) one short line in the close, just before the fudipeople.com line, e.g. "Next episode, we're going somewhere new. Subscribe so you don't miss it." Note the YouTube end screen (Subscribe button + next/latest video) in the production notes.
 - A closing **History sources & VERIFY list** block (private notes, not narration)
 
 ## Two Versions Per Script

@@ -57,9 +57,11 @@ Soldiers can't keep their feet. Those going up fall. Those going down fall. And
 by evening the Roman general calls them off.
 
 We know this because the man commanding the town, Josephus, wrote it down. It
-didn't save them. The town fell. But for one day, this seed held back Rome."
+didn't save them. The town fell. But for one day, this seed held back Rome.
 
-**On screen:** "AD 67 · Jotapata, Galilee" / "Source of the story: an eyewitness"
+If you like finding out where your food really comes from, subscribe. Every episode, I follow a spice like this one across the world."
+
+**On screen:** "AD 67 · Jotapata, Galilee" / "Source of the story: an eyewitness" / then a Subscribe button pop-up on the subscribe line
 **B-roll:** soaked seeds turning to gel in your hand, spoon lifted to show it, map
 
 ## 4. History, part three: Ethiopia on the spice route (2:45-3:30)
@@ -167,9 +169,11 @@ butter Ethiopia saves for its feasts. Same little seed.
 
 Next time you see fenugreek on a label, you'll know it's been somewhere.
 
+Next episode, we're going somewhere new. Subscribe so you don't miss it.
+
 The written recipe is at fudipeople.com."
 
-**On screen:** "Recipe: fudipeople.com"
+**On screen:** "Recipe: fudipeople.com" · YouTube end screen: Subscribe button + next/latest video
 **B-roll:** tasting shot, then the seeds in your hand again
 
 ## VERIFY before filming

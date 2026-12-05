@@ -28,6 +28,8 @@ by evening the Roman general calls them off.
 We know this because the man commanding the town, Josephus, wrote it down. It
 didn't save them. The town fell. But for one day, this seed held back Rome.
 
+If you like finding out where your food really comes from, subscribe. Every episode, I follow a spice like this one across the world.
+
 So how does a seed like this end up in an Ethiopian kitchen?
 
 Around the same time as that siege, a kingdom was growing in the highlands of
@@ -83,5 +85,7 @@ Cattle feed. A king's tomb. A siege. A spice road down the Red Sea. And the
 butter Ethiopia saves for its feasts. Same little seed.
 
 Next time you see fenugreek on a label, you'll know it's been somewhere.
+
+Next episode, we're going somewhere new. Subscribe so you don't miss it.
 
 The written recipe is at fudipeople.com.
